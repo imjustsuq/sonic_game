@@ -1,1 +1,1 @@
-# sonic_game
+Um minigame do Sonic
